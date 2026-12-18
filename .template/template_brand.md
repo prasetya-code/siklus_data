@@ -33,6 +33,3 @@
 ## 7. Perhitungan Finansial Awal
 * **Estimasi modal awal:** Hitung biaya operasional minimum untuk 6–12 bulan pertama (biaya *server*/hosting, pembuatan konten, pemasaran, dan operasional tim).
 * **Tentukan metrik keberhasilan:** Selain keuntungan, Edutech sangat bergantung pada metrik dampak seperti *completion rate* (tingkat penyelesaian belajar), *retention rate*, dan peningkatan pemahaman pengguna.
-
-
-
